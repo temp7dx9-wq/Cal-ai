@@ -136,7 +136,7 @@ export default function ProfileScreen() {
 
         {/* Premium card */}
         {!user?.isPremium && (
-          <Pressable style={styles.premiumCard}>
+          <Pressable style={styles.premiumCard} onPress={() => router.push("/premium")}>
             <LinearGradient
               colors={["rgba(74,222,128,0.2)", "rgba(22,163,74,0.1)"]}
               start={{ x: 0, y: 0 }}
@@ -145,14 +145,14 @@ export default function ProfileScreen() {
             />
             <View style={styles.premiumContent}>
               <View style={styles.premiumIcon}>
-                <Ionicons name="diamond-outline" size={22} color={Colors.accent} />
+                <Ionicons name="diamond" size={22} color={Colors.accent} />
               </View>
               <View style={{ flex: 1 }}>
                 <Text style={styles.premiumTitle}>Upgrade to Premium</Text>
-                <Text style={styles.premiumSubtitle}>Unlimited scans, AI coach, advanced analytics</Text>
+                <Text style={styles.premiumSubtitle}>Unlimited scans · No ads · AI coach</Text>
               </View>
               <View style={styles.premiumPrice}>
-                <Text style={styles.premiumAmount}>₹199</Text>
+                <Text style={styles.premiumAmount}>$4.99</Text>
                 <Text style={styles.premiumPeriod}>/mo</Text>
               </View>
             </View>

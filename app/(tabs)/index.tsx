@@ -3,6 +3,7 @@ import {
   View, Text, StyleSheet, ScrollView, Pressable, Platform,
   RefreshControl, ActivityIndicator,
 } from "react-native";
+import AdBanner from "@/components/AdBanner";
 import Animated, {
   useSharedValue, useAnimatedProps, withTiming, useAnimatedStyle,
   withSpring, Easing,
@@ -153,6 +154,7 @@ export default function HomeScreen() {
 
   return (
     <View style={[styles.container, { paddingTop: topPad }]}>
+      <AdBanner isPremium={user?.isPremium} />
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentInsetAdjustmentBehavior="automatic"

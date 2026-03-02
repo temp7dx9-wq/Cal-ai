@@ -94,7 +94,7 @@ export default function OnboardingScreen() {
     setCurrentStep(next);
     Animated.spring(slideAnim, {
       toValue: 0,
-      useNativeDriver: true,
+      useNativeDriver: false,
       damping: 20,
       stiffness: 200,
     }).start();

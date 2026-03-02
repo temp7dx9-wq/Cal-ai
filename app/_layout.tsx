@@ -19,6 +19,7 @@ function RootLayoutNav() {
       <Stack.Screen name="(onboarding)" options={{ presentation: "modal" }} />
       <Stack.Screen name="(tabs)" />
       <Stack.Screen name="scan" options={{ presentation: "modal" }} />
+      <Stack.Screen name="premium" options={{ presentation: "modal" }} />
     </Stack>
   );
 }

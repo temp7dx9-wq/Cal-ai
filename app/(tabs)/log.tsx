@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import {
   View, Text, StyleSheet, ScrollView, Pressable, Platform, Alert,
 } from "react-native";
+import AdBanner from "@/components/AdBanner";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Ionicons } from "@expo/vector-icons";
 import { router } from "expo-router";
@@ -68,6 +69,7 @@ export default function LogScreen() {
 
   return (
     <View style={[styles.container, { paddingTop: topPad }]}>
+      <AdBanner isPremium={user?.isPremium} />
       {/* Header */}
       <View style={styles.header}>
         <Text style={styles.headerTitle}>Food Log</Text>
