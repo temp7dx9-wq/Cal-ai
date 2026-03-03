@@ -23,17 +23,17 @@ const PLANS: Record<PlanKey, {
 }> = {
   monthly: {
     label: "Monthly",
-    price: "$4.99",
+    price: "$0.99",
     period: "/month",
-    perMonth: "$4.99/mo",
+    perMonth: "$0.99/mo",
     productId: "calories_ai_monthly",
   },
   yearly: {
     label: "Yearly",
-    price: "$29.99",
+    price: "$4.99",
     period: "/year",
-    perMonth: "$2.49/mo",
-    badge: "SAVE 50%",
+    perMonth: "$0.41/mo",
+    badge: "BEST VALUE",
     productId: "calories_ai_yearly",
   },
 };
